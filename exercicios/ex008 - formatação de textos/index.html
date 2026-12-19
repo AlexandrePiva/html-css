@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formatação de textos</title>
+</head>
+<body>
+    <h1>Principais formatações</h1>
+    <h2>Negrito / Destaque</h2>
+    <p>Nesta frase temos um <b>termo em negrito</b> usando a tag &lt;b&gt; NÃO semântica.</p>
+    <p>Nesta frase temos um <strong>termo em destaque</strong> usando a tag &lt;strong&gt; semântica</p>
+    <h2>Itálico / Ênfase</h2>
+    <p>Nesta frase temos um <i>termo em itálico</i> usando a tag &lt;i&gt; NÃO semântica.</p>
+    <p>Nesta frase temos um <em>termo em ênfase</em> usando a tag &lt;em&gt; semântica</p>
+    <h2>Texto marcado</h2>
+    <p>Podemos criar também <mark style="color: white;background-color: black;">um texto marcado</mark> criando a tag &lt;mark&gt;</p>
+    <h2>Texto grande e texto pequeno</h2>
+    <p>Estamos criando um <big>texto grande</big> e um <small>texto pequeno</small> neste parágrafo.</p>
+    <h2>Texto deletado</h2>
+    <p>Podemos marcar um <del>texto como excluído</del>, para indicar que ele deve ser lido e desconsiderado.</p>
+    <h2>Texto inserido</h2>
+    <p>Podemos marcar um <ins>texto como inserido</ins>, para dar uma ênfase e indicar que ele foi adicionado.</p>
+    <p>Existe também o <u>sublinhado</u> com a tag &lt;u&gt;, que está descontinuado.</p>
+    <h2>Texto sobrescrito</h2>
+    <p>Para escrever coisas do tipo x<sup>2</sup>+3</p>
+    <h2>Texto subscrito</h2>
+    <p>para escrever coisas do tipo H<sub>2</sub>O</p>
+    <h2>Trechos de código</h2>
+    <p>Para marcar o texto como código isamos a tag &lt;code&gt;</p>
+    <code>
+        num = int(input("Digite um número: ""))
+        if num % 2 == 0:
+            print(f'O número {num} é par')
+        else:
+            print(f'O número {num} é ímpar')
+        print("Fim do programa")
+    </code>
+    <p>E para marcar para exibir como foi digitado usamos a tag &lt;pre&gt;</p>
+    <pre>
+        <code>
+            num = int(input("Digite um número: ""))
+            if num % 2 == 0:
+                print(f'O número {num} é par')
+            else:
+                print(f'O número {num} é ímpar')
+            print("Fim do programa")
+        </code>
+    </pre>
+    <h2>Citações:</h2>
+    <p>Para marcar <q>citações</q> usamos a tag &lt;q&gt;</p>
+    <h3>Citações em bloco</h3>
+    <p>Para citações em bloco(várias linhas) usamos a tag &lt;blockquote&gt;</p>
+    <blockquote>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Tempore ea placeat quod, debitis consectetur nemo nesciunt officiis illo provident. Nisi sequi pariatur voluptatum veritatis cupiditate maiores doloremque fuga mollitia hic.</blockquote>
+    <h2>Abreviações:</h2>
+    <p>Eu estou estudando <abbr title="Hyper Text Markup Language">HTML</abbr> para criar sites.</p>
+    <h2>Texto invertido</h2>
+    <p><bdo dir="rtl">Este texto está invertido.</bdo></p>
+</body>
+</html>
