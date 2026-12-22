@@ -1,67 +1,84 @@
 @charset "UTF-8";
 
-*{
-    margin: 0;
-    padding: 0;
+@import url("https://fonts.googleapis.com/css2?family=Passion+One:wght@400;700;900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Sriracha&display=swap");
+
+:root {
+  --fonte-geral: Verdana, Geneva, Tahoma, sans-serif;
+  --fonte-titulos: "Passion One", sans-serif;
+  --fonte-poema: "Sriracha", cursive;
+}
+* {
+  margin: 0;
+  padding: 0;
 }
 
-html, body{
-    min-height: 100vh;
-    background-color: darkgray;
+html,
+body {
+  min-height: 100vh;
+  background-color: darkgray;
+  font-family: var(--fonte-geral);
 }
 
-header{
-    background-color: black;
-    color: white;
-    text-align: center;
+header {
+  background-color: black;
+  color: white;
+  text-align: center;
 }
 
-header > h1{
-    padding-top: 50px;
-    /*Letras maiúsculas:
+header > h1 {
+  padding-top: 50px;
+  /*Letras maiúsculas:
     text-transform: uppercase;*/
-    font-variant: small-caps;/*todas as letras maiúsculas com as iniciais maiores*/
+  font-family: var(--fonte-titulos);
+  font-variant: small-caps; /*todas as letras maiúsculas com as iniciais maiores*/
+  font-size: 10vw; /*muda o tamanho da letra conforme a largura da viewport muda*/
 }
 
-header > p{
-    padding-bottom: 50px;
+header > p {
+  padding-bottom: 50px;
 }
 
-header a, footer a{
-  color: white;  
+header a,
+footer a {
+  color: white;
   text-decoration: none;
   font-weight: bolder;
 }
 
-header a:hover, footer a:hover{
-    text-decoration: underline;
+header a:hover,
+footer a:hover {
+  text-decoration: underline;
 }
 
-section{
-    padding-top: 10vh;
-    padding-bottom: 10vh;
-    line-height: 2em;/*espaçamento entre linhas*/
-    padding-left: 30px;
+section {
+  padding-top: 10vh;
+  padding-bottom: 10vh;
+  line-height: 2em; /*espaçamento entre linhas*/
+  padding-left: 30px;
+  font-family: var(--fonte-poema);
+  font-size: 3.5vw;
 }
 
-section.normal{
-    background-color: white;
-    color: black;
+section.normal {
+  background-color: white;
+  color: black;
 }
 
-section.imagem{
-    background-color: rgba(0, 0, 0, 0.664);
-    color: white;
+section.imagem {
+  background-color: rgba(0, 0, 0, 0.664);
+  color: white;
 }
 
-section.imagem > p{
-    background-color: rgba(0, 0, 0, 0.26);
-    width: 400px;
+section.imagem > p {
+  display: inline-block; /*a caixa de adapta ao conteúdo*/
+  background-color: rgba(0, 0, 0, 0.26);
+  padding: 5px;
 }
 
-footer{
-    background-color: black;
-    text-align: center;
-    color: white;
-    padding: 10px;
+footer {
+  background-color: black;
+  text-align: center;
+  color: white;
+  padding: 10px;
 }
