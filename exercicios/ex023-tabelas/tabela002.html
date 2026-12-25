@@ -10,13 +10,21 @@
       }
 
       table {
+        position: relative; /* Primeiro passo para tornar o cabeçalho fixo*/
         min-width: 500px;
         height: 150px;
         margin: 0 auto;
         border-collapse: collapse;
       }
 
-      caption{
+      /* SEGUNDO PASSO PARA TORNAR O CABEÇALHO FIXO */
+      thead > tr > th {
+        position: sticky; /*COLADO*/
+        top: -1px; /*COLA O CABEÇALHO DA TABELA NO TOPO DA DIV*/
+        background-color: #383834;
+      }
+
+      caption {
         font-size: 1.4em;
         font-weight: bolder;
         padding: 5px;
@@ -26,13 +34,23 @@
       th,
       td {
         padding: 10px;
-        border: 1px solid lightgray;
+        border: 1px solid black;
       }
 
       thead,
       tfoot {
-        background-color: gray;
-        color: #fff;
+        background-color: #383834;
+        color: white;
+      }
+
+      /* 
+      CRIANDO EFEITO ZEBRADO :
+      ímpar -> odd, o mesmo que (2n-1)
+      par -> even, o mesmo que (2n)
+      
+      */
+      tbody > tr:nth-child(2n) {
+        background-color: lightgray;
       }
 
       td.numero {
@@ -54,13 +72,15 @@
     -->
     <main>
       <section>
-          <table>
-              <caption>Unidades Federativas do Brasil por população</caption>
+        <table>
+          <caption>
+            Unidades Federativas do Brasil por população
+          </caption>
           <thead>
             <tr>
               <th scope="col">Estado</th>
-              <th scope="col" style="width: 100px;">População</th>
-              <th scope="col" style="width: 80px;">% do total</th>
+              <th scope="col" style="width: 100px">População</th>
+              <th scope="col" style="width: 80px">% do total</th>
             </tr>
           </thead>
           <tbody>
@@ -94,6 +114,96 @@
               <td class="numero">11 233 317</td>
               <td class="numero">5,26</td>
             </tr>
+            <tr>
+              <td>Rio Grande do Sul</td>
+              <td class="numero">11 233 317</td>
+              <td class="numero">5,26</td>
+            </tr>
+            <tr>
+              <td>Rio Grande do Sul</td>
+              <td class="numero">11 233 317</td>
+              <td class="numero">5,26</td>
+            </tr>
+            <tr>
+              <td>Rio Grande do Sul</td>
+              <td class="numero">11 233 317</td>
+              <td class="numero">5,26</td>
+            </tr>
+            <tr>
+              <td>Rio Grande do Sul</td>
+              <td class="numero">11 233 317</td>
+              <td class="numero">5,26</td>
+            </tr>
+            <tr>
+              <td>Rio Grande do Sul</td>
+              <td class="numero">11 233 317</td>
+              <td class="numero">5,26</td>
+            </tr>
+            <tr>
+              <td>Rio Grande do Sul</td>
+              <td class="numero">11 233 317</td>
+              <td class="numero">5,26</td>
+            </tr>
+            <tr>
+              <td>Rio Grande do Sul</td>
+              <td class="numero">11 233 317</td>
+              <td class="numero">5,26</td>
+            </tr>
+            <tr>
+              <td>Rio Grande do Sul</td>
+              <td class="numero">11 233 317</td>
+              <td class="numero">5,26</td>
+            </tr>
+            <tr>
+              <td>Rio Grande do Sul</td>
+              <td class="numero">11 233 317</td>
+              <td class="numero">5,26</td>
+            </tr>
+            <tr>
+              <td>Rio Grande do Sul</td>
+              <td class="numero">11 233 317</td>
+              <td class="numero">5,26</td>
+            </tr>
+            <tr>
+              <td>Rio Grande do Sul</td>
+              <td class="numero">11 233 317</td>
+              <td class="numero">5,26</td>
+            </tr>
+            <tr>
+              <td>Rio Grande do Sul</td>
+              <td class="numero">11 233 317</td>
+              <td class="numero">5,26</td>
+            </tr>
+            <tr>
+              <td>Rio Grande do Sul</td>
+              <td class="numero">11 233 317</td>
+              <td class="numero">5,26</td>
+            </tr>
+            <tr>
+              <td>Rio Grande do Sul</td>
+              <td class="numero">11 233 317</td>
+              <td class="numero">5,26</td>
+            </tr>
+            <tr>
+              <td>Rio Grande do Sul</td>
+              <td class="numero">11 233 317</td>
+              <td class="numero">5,26</td>
+            </tr>
+            <tr>
+              <td>Rio Grande do Sul</td>
+              <td class="numero">11 233 317</td>
+              <td class="numero">5,26</td>
+            </tr>
+            <tr>
+              <td>Rio Grande do Sul</td>
+              <td class="numero">11 233 317</td>
+              <td class="numero">5,26</td>
+            </tr>
+            <tr>
+              <td>Rio Grande do Sul</td>
+              <td class="numero">11 233 317</td>
+              <td class="numero">5,26</td>
+            </tr>
           </tbody>
           <tfoot>
             <tr>
@@ -102,6 +212,14 @@
             </tr>
           </tfoot>
         </table>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Saepe, omnis! Perspiciatis facilis odit vel aspernatur quam nam asperiores voluptates dolores possimus ullam totam ex cum, fugit ipsam excepturi magnam quo. Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptates rerum atque sequi asperiores officiis est. Doloribus officia deserunt ea laboriosam eligendi ratione dignissimos, similique eaque libero neque quo dolores temporibus. Lorem ipsum dolor, sit amet consectetur adipisicing elit. Enim, numquam labore? Harum cupiditate, blanditiis, quasi ad dicta molestias ab commodi fugiat autem odio sunt iste totam, at soluta et rerum. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Blanditiis, deserunt possimus. Maiores aspernatur quo molestias, repellendus, enim quisquam possimus ut accusamus unde architecto culpa eligendi asperiores pariatur voluptates natus aut?</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Saepe, omnis! Perspiciatis facilis odit vel aspernatur quam nam asperiores voluptates dolores possimus ullam totam ex cum, fugit ipsam excepturi magnam quo. Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptates rerum atque sequi asperiores officiis est. Doloribus officia deserunt ea laboriosam eligendi ratione dignissimos, similique eaque libero neque quo dolores temporibus. Lorem ipsum dolor, sit amet consectetur adipisicing elit. Enim, numquam labore? Harum cupiditate, blanditiis, quasi ad dicta molestias ab commodi fugiat autem odio sunt iste totam, at soluta et rerum. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Blanditiis, deserunt possimus. Maiores aspernatur quo molestias, repellendus, enim quisquam possimus ut accusamus unde architecto culpa eligendi asperiores pariatur voluptates natus aut?</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Saepe, omnis! Perspiciatis facilis odit vel aspernatur quam nam asperiores voluptates dolores possimus ullam totam ex cum, fugit ipsam excepturi magnam quo. Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptates rerum atque sequi asperiores officiis est. Doloribus officia deserunt ea laboriosam eligendi ratione dignissimos, similique eaque libero neque quo dolores temporibus. Lorem ipsum dolor, sit amet consectetur adipisicing elit. Enim, numquam labore? Harum cupiditate, blanditiis, quasi ad dicta molestias ab commodi fugiat autem odio sunt iste totam, at soluta et rerum. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Blanditiis, deserunt possimus. Maiores aspernatur quo molestias, repellendus, enim quisquam possimus ut accusamus unde architecto culpa eligendi asperiores pariatur voluptates natus aut?</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Saepe, omnis! Perspiciatis facilis odit vel aspernatur quam nam asperiores voluptates dolores possimus ullam totam ex cum, fugit ipsam excepturi magnam quo. Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptates rerum atque sequi asperiores officiis est. Doloribus officia deserunt ea laboriosam eligendi ratione dignissimos, similique eaque libero neque quo dolores temporibus. Lorem ipsum dolor, sit amet consectetur adipisicing elit. Enim, numquam labore? Harum cupiditate, blanditiis, quasi ad dicta molestias ab commodi fugiat autem odio sunt iste totam, at soluta et rerum. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Blanditiis, deserunt possimus. Maiores aspernatur quo molestias, repellendus, enim quisquam possimus ut accusamus unde architecto culpa eligendi asperiores pariatur voluptates natus aut?</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Saepe, omnis! Perspiciatis facilis odit vel aspernatur quam nam asperiores voluptates dolores possimus ullam totam ex cum, fugit ipsam excepturi magnam quo. Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptates rerum atque sequi asperiores officiis est. Doloribus officia deserunt ea laboriosam eligendi ratione dignissimos, similique eaque libero neque quo dolores temporibus. Lorem ipsum dolor, sit amet consectetur adipisicing elit. Enim, numquam labore? Harum cupiditate, blanditiis, quasi ad dicta molestias ab commodi fugiat autem odio sunt iste totam, at soluta et rerum. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Blanditiis, deserunt possimus. Maiores aspernatur quo molestias, repellendus, enim quisquam possimus ut accusamus unde architecto culpa eligendi asperiores pariatur voluptates natus aut?</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Saepe, omnis! Perspiciatis facilis odit vel aspernatur quam nam asperiores voluptates dolores possimus ullam totam ex cum, fugit ipsam excepturi magnam quo. Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptates rerum atque sequi asperiores officiis est. Doloribus officia deserunt ea laboriosam eligendi ratione dignissimos, similique eaque libero neque quo dolores temporibus. Lorem ipsum dolor, sit amet consectetur adipisicing elit. Enim, numquam labore? Harum cupiditate, blanditiis, quasi ad dicta molestias ab commodi fugiat autem odio sunt iste totam, at soluta et rerum. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Blanditiis, deserunt possimus. Maiores aspernatur quo molestias, repellendus, enim quisquam possimus ut accusamus unde architecto culpa eligendi asperiores pariatur voluptates natus aut?</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Saepe, omnis! Perspiciatis facilis odit vel aspernatur quam nam asperiores voluptates dolores possimus ullam totam ex cum, fugit ipsam excepturi magnam quo. Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptates rerum atque sequi asperiores officiis est. Doloribus officia deserunt ea laboriosam eligendi ratione dignissimos, similique eaque libero neque quo dolores temporibus. Lorem ipsum dolor, sit amet consectetur adipisicing elit. Enim, numquam labore? Harum cupiditate, blanditiis, quasi ad dicta molestias ab commodi fugiat autem odio sunt iste totam, at soluta et rerum. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Blanditiis, deserunt possimus. Maiores aspernatur quo molestias, repellendus, enim quisquam possimus ut accusamus unde architecto culpa eligendi asperiores pariatur voluptates natus aut?</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Saepe, omnis! Perspiciatis facilis odit vel aspernatur quam nam asperiores voluptates dolores possimus ullam totam ex cum, fugit ipsam excepturi magnam quo. Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptates rerum atque sequi asperiores officiis est. Doloribus officia deserunt ea laboriosam eligendi ratione dignissimos, similique eaque libero neque quo dolores temporibus. Lorem ipsum dolor, sit amet consectetur adipisicing elit. Enim, numquam labore? Harum cupiditate, blanditiis, quasi ad dicta molestias ab commodi fugiat autem odio sunt iste totam, at soluta et rerum. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Blanditiis, deserunt possimus. Maiores aspernatur quo molestias, repellendus, enim quisquam possimus ut accusamus unde architecto culpa eligendi asperiores pariatur voluptates natus aut?</p>
       </section>
     </main>
   </body>
