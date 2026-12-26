@@ -10,11 +10,17 @@
         font-family: Arial, Helvetica, sans-serif;
       }
 
-      iframe{
+      iframe {
         width: 95vw;
         height: 400px;
         border: 2px solid black;
-        box-shadow: 1px 1px 8px rgba(0, 0, 0, 0.356)
+        box-shadow: 1px 1px 8px rgba(0, 0, 0, 0.356);
+      }
+
+      ul > li {
+        list-style: none;
+        display: inline;
+        padding: 0 10px;
       }
     </style>
   </head>
@@ -27,9 +33,15 @@
     </p>
 
     <ul>
-      <li><a href="paginas-extras/pag001.html" target="quadro">Primeira página</a></li>
-      <li><a href="paginas-extras/pag002.htm" target="quadro">Segunda Página</a></li>
-      <li><a href="paginas-extras/pag003.html" target="quadro">Terceira Página</a></li>
+      <li>
+        <a href="paginas-extras/pag001.html" target="quadro">Primeira página</a>
+      </li>
+      <li>
+        <a href="paginas-extras/pag002.htm" target="quadro">Segunda Página</a>
+      </li>
+      <li>
+        <a href="paginas-extras/pag003.html" target="quadro">Terceira Página</a>
+      </li>
     </ul>
 
     <p>
@@ -41,7 +53,11 @@
       tempora nisi aliquid alias architecto ut maiores vero?
     </p>
 
-    <iframe srcdoc="<img src='imagens/Piva_s-BurguerLOGO-OFICIAL-200px.png'>" name="quadro">
+    <!-- No SRCDOC coloca-se o conteúdo estático mostrado no iframe quando a página é carregada ou atualizada. Usando tags html:  no exemplo abaixo foram inseridos um h1, um parágrafo com Lorem e uma imagem.  -->
+    <iframe
+      srcdoc="<h1>Escolha uma das opções acima</h1><p style='text-align: justify;font-family: Arial;'>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Corrupti incidunt dolore recusandae magni nam, est exercitationem sapiente aliquam cupiditate atque nisi eos praesentium consectetur iste. Dolorem praesentium ullam mollitia a. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Est magnam odit in sequi voluptas aperiam quae dolor, a illum facere ipsa, pariatur fuga ipsum doloremque impedit cumque corporis. Culpa, unde.</p> <img src='imagens/Piva_s-BurguerLOGO-OFICIAL-200px.png'>"
+      name="quadro"
+    >
       <p>Infelizmente seu navegdor não é compatível com iframe!</p>
     </iframe>
 
