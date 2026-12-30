@@ -1,16 +1,33 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-br">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-</head>
-<body>
+    <style>
+      .botao {
+        background-color: rgba(0, 0, 255, 0.555);
+        font-weight: bolder;
+        color: white;
+        border-radius: 10px;
+      }
+
+      .botao:hover {
+        background-color: rgba(255, 0, 0, 0.555);
+        box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.295);
+      }
+    </style>
+  </head>
+  <body>
     <h1>Formulários - Checkbox e Radio button</h1>
     <form action="cad.php" method="get">
-        <p>
-            <label for=""></label>
-        </p>
+      <p>
+        <label for=""></label>
+      </p>
+      <p>
+        <input class="botao" type="submit" value="Enviar" />
+        <input class="botao" type="reset" value="Limpar" />
+      </p>
     </form>
-</body>
+  </body>
 </html>
