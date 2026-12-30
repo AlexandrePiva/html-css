@@ -20,10 +20,25 @@
   </head>
   <body>
     <h1>Formulários - Checkbox e Radio button</h1>
-    <form action="cad.php" method="get">
-      <p>
-        <label for=""></label>
-      </p>
+    <form action="cad.php" method="get" autocomplete="off">
+      <fieldset>
+        <legend>Sexo</legend>
+        <input type="radio" name="sexo" id="id-masculino" value="Masculino"/>
+        <label for="id-masculino">Masculino</label><br>
+        <input type="radio" name="sexo" id="id-feminino" value="Feminino"/>
+        <label for="id-feminino">Feminino</label>
+      </fieldset>
+      <fieldset>
+        <legend>Esportes favoritos</legend>
+        <input type="checkbox" name="futebol" id="id-futebol" />
+        <label for="id-futebol">Futebol</label> <br>
+        <input type="checkbox" name="volei" id="id-volei" />
+        <label for="id-volei">Volei</label> <br>
+        <input type="checkbox" name="natacao" id="id-natacao" />
+        <label for="id-natacao">Natação</label> <br>
+        <input type="checkbox" name="tenis" id="id-tenis" />
+        <label for="id-tenis">Tênis</label>
+      </fieldset>
       <p>
         <input class="botao" type="submit" value="Enviar" />
         <input class="botao" type="reset" value="Limpar" />
