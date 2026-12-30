@@ -1,15 +1,82 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-br">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-</head>
-<body>
-    <h1>Exemplo de Formulário - Telefone e e-mail/h1>
-        <form action="#" method="get">
-            <label for="id-telefone">Telefone:</label>
-            <input type="tel" name="telefone" id="id-telefone">
-        </form>
-</body>
+    <style>
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      fieldset {
+        background-color: rgba(0, 0, 0, 0.103);
+        border: 0px;
+        box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.301);
+      }
+
+      fieldset > legend {
+        font-size: 1.2em;
+      }
+
+      label {
+        font-size: 0.9em;
+        font-style: italic;
+      }
+
+      input {
+        background-color: rgba(0, 0, 0, 0.13);
+        border: 0px;
+      }
+
+      .botao {
+        background-color: rgba(0, 0, 255, 0.555);
+        font-weight: bolder;
+        color: white;
+        border-radius: 10px;
+      }
+
+      .botao:hover {
+        background-color: rgba(255, 0, 0, 0.555);
+        box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.295);
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Exemplo de Formulário - Telefone e e-mail</h1>
+    <form action="cad.php" method="get">
+      <fieldset>
+        <legend>Dados pessoais</legend>
+        <p>
+          <label for="id-nome">Nome:</label>
+          <input
+            type="text"
+            name="nome"
+            id="id-nome"
+            required
+            minlength="5"
+            maxlength="30"
+          />
+        </p>
+        <p>
+          <label for="id-telefone">Telefone:</label>
+          <input type="tel" name="telefone" id="id-telefone" required />
+        </p>
+        <p>
+          <label for="id-email">e-mail:</label>
+          <input
+            type="email"
+            name="email"
+            id="id-email"
+            required
+            type="email"
+          />
+        </p>
+      </fieldset>
+      <p>
+        <input class="botao" type="submit" value="Enviar" />
+        <input class="botao" type="reset" value="Limpar" />
+      </p>
+    </form>
+  </body>
 </html>
