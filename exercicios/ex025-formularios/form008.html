@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Formulários - Elemento output</h1>
+    <form action="#" method="post">
+      <p>
+        <label for="idnumero1">Número 1:</label>
+        <input
+          type="number"
+          name="numero"
+          id="idnumero1"
+          oninput="
+            idsoma.innerHTML = Number(idnumero1.value) + Number(idnumero2.value)
+          "
+        />
+      </p>
+      <p>
+        <label for="idnumero2">Número 2:</label>
+        <input
+          type="number"
+          name="numero2"
+          id="idnumero2"
+          oninput="
+            idsoma.innerHTML = Number(idnumero1.value) + Number(idnumero2.value)
+          "
+        />
+      </p>
+      <p>
+        <label for="idsoma">Soma:</label><br />
+        <output name="soma" id="idsoma">0</output>
+      </p>
+      <p>
+        <input type="submit" value="Enviar" />
+        <input type="reset" value="Limpar" />
+      </p>
+    </form>
+  </body>
+</html>
