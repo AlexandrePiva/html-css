@@ -28,16 +28,24 @@ menu li {
   background-color: rgb(44, 44, 44);
   color: white;
   display: inline-block;
-  padding: 10px;font-weight: bold;
+  padding: 10px;
+  font-weight: bold;
   font-size: 0.9em;
 }
 
 menu li:hover {
-    background-color: rgba(44, 44, 44, 0.397);
+  background-color: rgba(44, 44, 44, 0.397);
 }
 
 article {
-    width: 600px;
-    display: block;
-    margin: auto;
+  width: 600px;
+  display: block;
+  margin: auto;
+}
+
+article > h2 {
+    text-align: center;
+}
+article > p {
+  text-align: justify;
 }
