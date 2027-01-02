@@ -16,10 +16,11 @@
   }
 
   body {
-     background-image: url(../imagens/back-print.jpg); /*DESNECESSÁRIO, NÃO IMPRIME BACKGROUND EM IMPRESSORA */
+    background-image: url(../imagens/back-print.jpg); /*DESNECESSÁRIO, NÃO IMPRIME BACKGROUND EM IMPRESSORA */
   }
 
   main {
+    width: 90vw;
     border: 2px solid black;
   }
 
@@ -28,7 +29,9 @@
     color: black;
   }
 
-  main::after{
+  main::after {
+    font-size: 0.45em;
+    text-decoration: overline;
     content: "Esta impressão foi feita através do site: https://alexandrepiva.github.io/html-css/exercicios/ex026-mediaQueries/mq004/index.html";
   }
 
