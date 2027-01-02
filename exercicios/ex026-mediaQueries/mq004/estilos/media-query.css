@@ -16,7 +16,7 @@
   }
 
   body {
-    /* background-image: url(../imagens/back-print.jpg); DESNECESSÁRIO, NÃO IMPRIME BACKGROUND EM IMPRESSORA */
+     background-image: url(../imagens/back-print.jpg); /*DESNECESSÁRIO, NÃO IMPRIME BACKGROUND EM IMPRESSORA */
   }
 
   main {
