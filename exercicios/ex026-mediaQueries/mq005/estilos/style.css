@@ -40,47 +40,47 @@ menu > ul > li > a {
   border-top: 2px solid gray;
 }
 
-i#burguer{
-    background-color: rgb(49, 49, 49);
-    color: white;
-    display: block;
-    text-align: center;
-    padding: 10px;
+i#burguer {
+  background-color: rgb(49, 49, 49);
+  color: white;
+  display: block;
+  text-align: center;
+  padding: 10px;
 }
 
-i#burguer:hover{
-    background-color: white;
-    color: black;
-    cursor: pointer;
+i#burguer:hover {
+  background-color: white;
+  color: black;
+  cursor: pointer;
 }
 
 menu > ul > li > a:hover {
-    background-color: gray;
+  background-color: gray;
 }
 
-main{
-    width: 90vw;
-    background-color: #fff;
-    margin: auto;
-    margin-top: 10px;
-    padding: 10px;
-    border-radius: 10px;
+main {
+  width: 90vw;
+  background-color: #fff;
+  margin: auto;
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 10px;
 }
 
-article>h2{
-    padding-bottom: 10px;
+article > h2 {
+  padding-bottom: 10px;
 }
 
-article>p{
-    text-align: justify;
-    margin-bottom: 20px;
-    text-indent: 20px;
+article > p {
+  text-align: justify;
+  margin-bottom: 20px;
+  text-indent: 20px;
 }
 
 .material-symbols-outlined {
   font-variation-settings:
-  'FILL' 0,
-  'wght' 400,
-  'GRAD' 0,
-  'opsz' 24
+    "FILL" 0,
+    "wght" 400,
+    "GRAD" 0,
+    "opsz" 24;
 }
